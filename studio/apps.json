@@ -1,6 +1,6 @@
 {
   "_how": "Source of truth for the website's catalog (the worlds on the home page, the Apps page, the early-access and wall pickers) and for the store link on each app's marketing page. Edit here, then run: python3 scripts/build_catalog.py --refresh  (--refresh reads live App Store data for every bundle id from Apple's public lookup API into 'store'). status: live | soon | dev | lab. 'live' is set by --refresh when the store has the app. Never list PromoVault (internal) or RoadMind (folding into Sidequest). Apps with a 'world' entry get a planet in the Worlds section (order: worldsOrder) and orbit the Slice in the hero (order: heroOrder); their planet look lives in docs/studio/worlds.js under the same slug. Also read by PromoVault (it bundles this file and downloads the published copy to know which apps are on the App Store) and by the promo page (docs/_shared/promo.js): keep the keys refreshed, slug, name, bundle, status, tagline and store stable. 'refreshed' is stamped by --refresh.",
-  "refreshed": "2026-11-03T15:35:23Z",
+  "refreshed": "2026-11-28T23:49:01Z",
   "apps": [
     {
       "slug": "criticalpath",
@@ -81,7 +81,7 @@
       "slug": "peppertalk",
       "name": "PepperTalk",
       "color": "#CC3D2B",
-      "status": "soon",
+      "status": "live",
       "featured": true,
       "bundle": "com.aguach1leLabs.PepperTalk",
       "minIOS": "17.5",
@@ -126,13 +126,39 @@
             "Un coach de frases que detecta \"perdón por molestar\" y \"tú siempre\""
           ]
         }
+      },
+      "store": {
+        "us": {
+          "id": 6654888188,
+          "name": "PepperTalk",
+          "url": "https://apps.apple.com/us/app/peppertalk/id6654888188",
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "currency": "USD",
+          "version": "1.0",
+          "minimumOsVersion": "17.5",
+          "released": "2026-11-22",
+          "ipad": true
+        },
+        "mx": {
+          "id": 6654888188,
+          "name": "PepperTalk",
+          "url": "https://apps.apple.com/mx/app/peppertalk/id6654888188",
+          "price": 69.0,
+          "formattedPrice": "$69.00",
+          "currency": "MXN",
+          "version": "1.0",
+          "minimumOsVersion": "17.5",
+          "released": "2026-11-22",
+          "ipad": true
+        }
       }
     },
     {
       "slug": "fidgetlog",
       "name": "FidgetLog",
       "color": "#A56BFF",
-      "status": "soon",
+      "status": "live",
       "featured": true,
       "bundle": "com.aguach1leLabs.FidgetLog",
       "minIOS": "17.5",
@@ -170,6 +196,32 @@
             "Una página de evolución por cada día que juegas",
             "Huevos sorpresa que se ganan, nunca se compran"
           ]
+        }
+      },
+      "store": {
+        "us": {
+          "id": 6797057659,
+          "name": "Fidget & ASMR - FidgetLog",
+          "url": "https://apps.apple.com/us/app/fidget-asmr-fidgetlog/id6797057659",
+          "price": 0.0,
+          "formattedPrice": "Free",
+          "currency": "USD",
+          "version": "1.0",
+          "minimumOsVersion": "17.5",
+          "released": "2026-11-22",
+          "ipad": true
+        },
+        "mx": {
+          "id": 6797057659,
+          "name": "Fidget & ASMR - FidgetLog",
+          "url": "https://apps.apple.com/mx/app/fidget-asmr-fidgetlog/id6797057659",
+          "price": 0.0,
+          "formattedPrice": "Gratis",
+          "currency": "MXN",
+          "version": "1.0",
+          "minimumOsVersion": "17.5",
+          "released": "2026-11-22",
+          "ipad": true
         }
       }
     },
@@ -291,12 +343,12 @@
         "es": "Hábitos"
       },
       "tagline": {
-        "en": "Climb it. Never miss twice.",
-        "es": "Sube 30 días sin fallar dos"
+        "en": "One kept day, one stage up",
+        "es": "Un día cumplido, una etapa"
       },
       "summary": {
-        "en": "A new habit as a 30-day climb, with quests, XP, levels and Shields that forgive a single slip.",
-        "es": "Un hábito nuevo como un ascenso de 30 días, con misiones, XP, niveles y escudos que perdonan un tropiezo."
+        "en": "Climb a real mountain's route, camp by camp, one kept day of habits at a time.",
+        "es": "Sube la ruta real de una montaña, campamento por campamento, un día de hábitos cumplido a la vez."
       },
       "needs": {
         "en": [
@@ -309,19 +361,19 @@
       "world": {
         "bg": "#08170F",
         "tagline": {
-          "en": "Climb it. Never miss twice.",
-          "es": "Sube 30 días sin fallar dos"
+          "en": "One kept day, one stage up.",
+          "es": "Un día cumplido, una etapa."
         },
         "bullets": {
           "en": [
-            "A new habit as a 30-day climb in three phases",
-            "Shields forgive a single slip",
-            "XP and levels from Trailhead to Peak"
+            "Climb a real mountain's route, camp by camp",
+            "Thirty kept days of habits reach the summit",
+            "A missed day waits at camp; supplies carry you"
           ],
           "es": [
-            "Un hábito nuevo como un ascenso de 30 días en tres fases",
-            "Los escudos te perdonan un tropiezo",
-            "XP y niveles en seis rangos, hasta la cima"
+            "Sube la ruta real de una montaña, campamento por campamento",
+            "Treinta días de hábitos cumplidos llegan a la cumbre",
+            "Un día fallado espera en el campamento; tus provisiones te llevan"
           ]
         }
       }
@@ -561,7 +613,7 @@
           "price": 1.99,
           "formattedPrice": "$1.99",
           "currency": "USD",
-          "version": "1.0",
+          "version": "1.1",
           "minimumOsVersion": "17.5",
           "released": "2026-10-05",
           "ipad": true
@@ -573,7 +625,7 @@
           "price": 39.0,
           "formattedPrice": "$39.00",
           "currency": "MXN",
-          "version": "1.0",
+          "version": "1.1",
           "minimumOsVersion": "17.5",
           "released": "2026-10-05",
           "ipad": true
@@ -849,7 +901,7 @@
           "price": 1.99,
           "formattedPrice": "$1.99",
           "currency": "USD",
-          "version": "1.0",
+          "version": "1.1",
           "minimumOsVersion": "17.0",
           "released": "2026-09-16",
           "ipad": true
@@ -861,7 +913,7 @@
           "price": 39.0,
           "formattedPrice": "$39.00",
           "currency": "MXN",
-          "version": "1.0",
+          "version": "1.1",
           "minimumOsVersion": "17.0",
           "released": "2026-09-16",
           "ipad": true
@@ -1129,7 +1181,7 @@
       "slug": "pawchart",
       "name": "PawChart",
       "color": "#8A5AC4",
-      "status": "dev",
+      "status": "live",
       "bundle": "com.aguach1leLabs.PawChart",
       "minIOS": "17.5",
       "android": true,
@@ -1148,6 +1200,32 @@
       "needs": {
         "en": [],
         "es": []
+      },
+      "store": {
+        "us": {
+          "id": 6832112246,
+          "name": "PawChart: Pet Care & Vitals",
+          "url": "https://apps.apple.com/us/app/pawchart-pet-care-vitals/id6832112246",
+          "price": 2.99,
+          "formattedPrice": "$2.99",
+          "currency": "USD",
+          "version": "1.0",
+          "minimumOsVersion": "17.5",
+          "released": "2026-11-08",
+          "ipad": true
+        },
+        "mx": {
+          "id": 6832112246,
+          "name": "PawChart: Pet Care & Vitals",
+          "url": "https://apps.apple.com/mx/app/pawchart-pet-care-vitals/id6832112246",
+          "price": 69.0,
+          "formattedPrice": "$69.00",
+          "currency": "MXN",
+          "version": "1.0",
+          "minimumOsVersion": "17.5",
+          "released": "2026-11-08",
+          "ipad": true
+        }
       }
     },
     {
